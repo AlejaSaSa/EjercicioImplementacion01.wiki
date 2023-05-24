@@ -1,4 +1,5 @@
 Welcome to the EjercicioImplementacion01 wiki!
+
 Contexto
 
 Se requiere desarrollar una aplicación que permita consultar información sobre series de televisión.
