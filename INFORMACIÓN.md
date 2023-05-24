@@ -1,4 +1,3 @@
-
 ***
 **link del diagrama**: https://app.genmymodel.com/api/projects/_wgXDkPnDEe2JlLbgf0QSMg/diagrams/_whIfoPnDEe2JlLbgf0QSMg/svg
 
@@ -14,6 +13,8 @@ Una serie tiene una lista con los nombres de los directores y de los actores. Ta
 Cada serie tiene un conjunto de episodios. De cada episodio se requiere su nombre, un resumen y su duración.
 
 Las series son emitidas en diferentes plataformas. De la plataforma se requiere el nombre, el sitio web y el listado de planes y precios que ofrece.
+
+***
 
 
 
