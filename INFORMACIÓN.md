@@ -1,4 +1,8 @@
+
+***
 **link del diagrama**: https://app.genmymodel.com/api/projects/_wgXDkPnDEe2JlLbgf0QSMg/diagrams/_whIfoPnDEe2JlLbgf0QSMg/svg
+
+***
 
 Contexto:
 Se requiere desarrollar una aplicación que permita consultar información sobre series de televisión.
