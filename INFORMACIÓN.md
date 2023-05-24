@@ -1,7 +1,9 @@
 ***
-**link del diagrama**: https://app.genmymodel.com/api/projects/_wgXDkPnDEe2JlLbgf0QSMg/diagrams/_whIfoPnDEe2JlLbgf0QSMg/svg
+**PARA VER EL DIAGRAMA:** [Diagrama de UML](https://app.genmymodel.com/api/projects/_wgXDkPnDEe2JlLbgf0QSMg/diagrams/_whIfoPnDEe2JlLbgf0QSMg/svg)
 
 ***
+***
+
 
 Contexto:
 Se requiere desarrollar una aplicación que permita consultar información sobre series de televisión.
@@ -14,7 +16,4 @@ Cada serie tiene un conjunto de episodios. De cada episodio se requiere su nombr
 
 Las series son emitidas en diferentes plataformas. De la plataforma se requiere el nombre, el sitio web y el listado de planes y precios que ofrece.
 
-***
-
-
-
+**
