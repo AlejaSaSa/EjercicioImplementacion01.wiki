@@ -1,11 +1,12 @@
 ***
-**PARA VER EL DIAGRAMA:** [Diagrama de UML](https://app.genmymodel.com/api/projects/_wgXDkPnDEe2JlLbgf0QSMg/diagrams/_whIfoPnDEe2JlLbgf0QSMg/svg)
+**PARA VER EL DIAGRAMA:**  [Diagrama de UML](https://app.genmymodel.com/api/projects/_wgXDkPnDEe2JlLbgf0QSMg/diagrams/_whIfoPnDEe2JlLbgf0QSMg/svg)
+![UML](https://app.genmymodel.com/api/projects/_wgXDkPnDEe2JlLbgf0QSMg/diagrams/_whIfoPnDEe2JlLbgf0QSMg/svg)
 
 ***
 ***
 
 
-Contexto:
+**Contexto**:
 Se requiere desarrollar una aplicación que permita consultar información sobre series de televisión.
 
 El elemento principal de la aplicación es una serie de la cual se requiere una imagen representativa, el nombre y un conjunto de categorías a la que pertenece (acción, drama, romance).
@@ -16,4 +17,5 @@ Cada serie tiene un conjunto de episodios. De cada episodio se requiere su nombr
 
 Las series son emitidas en diferentes plataformas. De la plataforma se requiere el nombre, el sitio web y el listado de planes y precios que ofrece.
 
-**
+***
+> Clases
