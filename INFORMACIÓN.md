@@ -17,4 +17,13 @@ Cada serie tiene un conjunto de episodios. De cada episodio se requiere su nombr
 Las series son emitidas en diferentes plataformas. De la plataforma se requiere el nombre, el sitio web y el listado de planes y precios que ofrece.
 
 ***
-> Clases
+> Clases,atributos y otros
+* Serie: Donde se pueden añadir nuevas series, pero ademas tiene los atributos "nombre" e "imagen" y estos a su vez van unidos con las siguientes clases "Episodios","plataforma" y categorias
+* Episodios: Donde se puede añadir nuevos episodios a la serie o series correspondientes,ademas estan los atributos "nombre", "resumen" y  "Duracion"
+* Categoria: Donde se puede añadir una nueva categoria la cual lleva una agregación con serie y categoria contiene el atributo "nombre".
+* Plataforma:Donde se pueden añadir plataformas unida como agregación a serie y compuesta de planes; ademas con atributos "Nombre" y "Sitio Web"
+* Plan: Donde se puede añadir planes y contiene los atributos "Duración" y "Precio"
+* Persona:Contiene los atributos "Nombre", "Foto" y descripcion de la que salen dos herencias "Actor" y "Director"
+* Actor: Donde se puede añadir un nuevo actor y esta el atributo "Personaje"
+* Director:Donde se puede añadir un nuevo director y esta el atributo ""
+***
